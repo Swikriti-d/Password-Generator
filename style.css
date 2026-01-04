@@ -1,0 +1,84 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: 'courier new', monospace;
+    margin: 0;
+}
+.password-container{
+    background-color: #ffb6b6;
+    width : 500px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgb(62, 62, 62);
+    margin: 10px;
+
+}
+.input-container{
+    border: solid 2px #000000;
+    display: flex;
+    padding: 10px;
+    border-radius: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input{
+    border: none;
+    background-color: transparent;
+    outline: none;
+    font-size: 24;
+    letter-spacing: 4px;
+}
+.imput::placeholder{
+    color: #000000;
+    font-size: 20px;
+    letter-spacing: 0px;
+}
+.fa-copy{
+    cursor: pointer;
+    opacity: 0.3;
+}
+
+.btn{
+    padding: 10px 20px;
+    margin: 10px 0;
+    font-size: 20px;
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: green;
+}
+
+.btn:active{
+    transform: scale(0.95);
+}
+.alert-container{
+    position: fixed;
+    width: 300px;
+    height: auto;
+    background-color: lightgreen;
+    right: 20px;
+    bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgb(20, 20, 20);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    transition: right 0.5s ease-in-out;
+}
+.active.alert-container{
+    right:-350px;
+    animation: fadeInOut 3s forwards;
+}
